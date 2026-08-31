@@ -1,4 +1,4 @@
-package com.demo.java_redis.config;
+package com.demo.javaRedis.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

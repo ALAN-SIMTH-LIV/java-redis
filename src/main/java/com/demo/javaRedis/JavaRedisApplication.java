@@ -1,4 +1,4 @@
-package com.demo.java_redis;
+package com.demo.javaRedis;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

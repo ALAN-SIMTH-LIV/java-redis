@@ -1,7 +1,5 @@
-package com.demo.java_redis.utils;
+package com.demo.javaRedis.utils;
 
-import io.netty.util.Timeout;
-import jakarta.annotation.Resource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Component;

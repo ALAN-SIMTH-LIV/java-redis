@@ -1,13 +1,12 @@
-package com.demo.java_redis;
+package com.demo.javaRedis;
 
-import com.demo.java_redis.utils.RedisUtils;
+import com.demo.javaRedis.utils.RedisUtils;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Objects;
 import java.util.concurrent.TimeUnit;
 
 @SpringBootTest
