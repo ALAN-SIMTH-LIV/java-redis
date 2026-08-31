@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: java-redis
+  data:
+    redis:
+      host: 192.168.88.133
+      port: 6379
+      database: 0
+      lettuce:
+        pool:
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+          max-active: 8
